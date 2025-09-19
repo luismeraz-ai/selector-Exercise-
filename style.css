@@ -1,0 +1,64 @@
+h1 {
+    color: #AC6AC7;
+    border: 4px solid blue;
+    }
+
+    body {
+       background: #CED4D8; 
+    }
+
+     h2 { 
+        background: rgb(255,165,0);
+        
+
+    }
+
+    li {
+      color: blue;
+    }
+
+    p {
+
+      background-color: yellow;
+    }
+
+    .first {
+background-color: #fff;
+    }
+
+#important {
+border: 3px dashed #000ff0;
+
+}
+
+div p {
+ 
+  font-size: 30px;
+
+
+}
+
+input[type="email"] {
+  background-color: #808080;
+}
+
+#important::first-letter {
+  color: lime;
+  font-size: 90px;
+}
+ 
+h1 {
+  color: black; /* Initial color of the h1 element */
+  transition: color 0.3s ease; /* Optional: Smooth transition for the color change */
+}
+
+h1:hover {
+  color: navy; /* Color when the h1 element is hovered over */
+}
+
+div:nth-of-type(3) p {
+  background-color: hotpink;
+}
+
+
+
